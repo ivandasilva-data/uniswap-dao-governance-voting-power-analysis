@@ -2,7 +2,7 @@
 
 ![Static Badge](https://img.shields.io/badge/SQL-DuneSQL-orange) ![Static Badge](https://img.shields.io/badge/BI-Dune_Analytics-blue) ![Static Badge](https://img.shields.io/badge/Domain-DAO_Governance-purple)
 
-> **Key Takeaway:** Historically, **5 delegate addresses** suffice to surpass 50% of cast votes in Uniswap DAO—tightening to just **2–3 addresses** across 2026 executed proposals—while low turnout has repeatedly defeated unanimous upgrades below the 40M UNI quorum threshold.
+> **Key Takeaway:** Historically, **5 delegate addresses** suffice to surpass 50% of cast votes in Uniswap DAO—tightening to just **2–3 addresses** across 2026 executed proposals—while low turnout has defeated unanimous upgrades below the 40M UNI quorum threshold (most recently across three Dec 2026 proposals).
 
 ## Executive Summary
 On-chain governance analysis of **Uniswap DAO** on **Ethereum Mainnet** (Aug 2021 – Dec 2026) using **DuneSQL** and **Dune Analytics** to evaluate proposal outcomes, quorum dynamics, delegate participation rates, and voting power centralization across **105 on-chain governance proposals**:
@@ -16,7 +16,7 @@ On-chain governance analysis of **Uniswap DAO** on **Ethereum Mainnet** (Aug 202
 ## Governance & Business Implications
 * **Quorum Vulnerability & Voter Apathy:** Because average turnout (`49.20M UNI`) sits narrowly above the `40M UNI` quorum floor, routine protocol upgrades risk failing (`Defeated`) whenever 2–3 major delegates abstain, even with unanimous community support.
 * **High Reliance on Core Stewards:** With a 2026 Nakamoto Coefficient of `2–3` on executed votes, protocol resilience depends heavily on the operational continuity and alignment of a small group of top delegated addresses.
-* **Incentivizing Mid-Tier Delegation:** Because voting power drops sharply outside the top 5 delegates (where ranks 6–25 in Query 3 average `2M–4M UNI` per vote), DAO initiatives such as delegate incentive programs or delegation campaigns should focus on mobilizing passive token holders and mid-tier delegates to broaden quorum resilience.
+* **Incentivizing Mid-Tier Delegation:** Because average voting power per proposal drops below the top 5 whales (with ranks 6–25 in Query 3 averaging `2M–4M UNI` per vote as reported in the query results), DAO initiatives such as delegate incentive programs should focus on mobilizing passive token holders and mid-tier delegates to broaden quorum resilience.
 
 ---
 
